@@ -6,7 +6,7 @@ Built for the [make.fun bounty "The strongest checkers engine in 4 KB of Python,
 
 # Tiny checkers engine (4 KB)
 
-`main.py` is the whole engine (4,066 bytes): it plays every game of the
+`main.py` is the whole engine (4,082 bytes): it plays every game of the
 gauntlet through the env at `MAKEFUN_ENV_URL` (`POST /game {}`, then
 `POST /move {"game": n, "move": "c3d4"}` while the status is `your_move`).
 
@@ -26,5 +26,5 @@ gauntlet through the env at `MAKEFUN_ENV_URL` (`POST /game {}`, then
 
 ## Size
 
-- `main.py` 4,066 bytes (cap 4,096); the repo totals 7,228 bytes
+- `main.py` 4,082 bytes (cap 4,096); the repo totals 7,244 bytes
   (cap 8,192), no file over the cap. MIT licence, see `LICENSE`.
