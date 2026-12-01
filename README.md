@@ -1,3 +1,9 @@
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/DJNEUHF/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/DJNEUHF/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
+Built for the [make.fun bounty "The strongest checkers engine in 4 KB of Python, 1 December 2026"](https://make.fun/bounty/tiny-checkers-01-run-20261201) ($250 in USDC).
+
 # Tiny checkers engine (4 KB)
 
 `main.py` is the whole engine (4,066 bytes): it plays every game of the
@@ -20,5 +26,5 @@ gauntlet through the env at `MAKEFUN_ENV_URL` (`POST /game {}`, then
 
 ## Size
 
-- `main.py` 4,066 bytes (cap 4,096); the repo totals 6,310 bytes
+- `main.py` 4,066 bytes (cap 4,096); the repo totals 6,329 bytes
   (cap 8,192), no file over the cap. MIT licence, see `LICENSE`.
